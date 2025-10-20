@@ -1,5 +1,5 @@
 
-import imagen from "../../assets/HOME.PNG";
+import imagen from "../../../public/images/HOME.png";
 
 const Home = () => {
     return(
