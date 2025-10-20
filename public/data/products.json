@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1",
+    "name": "Conjunto Arezzo",
+    "price": 15000,
+    "category": "Conjunto",
+    "description": "Conjunto top + sort de lycra estampado, con elastico en el top",
+    "imageUrl": "/images/arezzo.jpeg"
+  },
+  {
+    "id": "2",
+    "name": "Conjunto Burdeus",
+    "price": 15000,
+    "category": "Conjunto",
+    "description": "Conjunto top + sort de lycra estampado, con elastico en el top",
+    "imageUrl": "/images/burdeus.jpeg"
+  },
+  {
+    "id": "3",
+    "name": "Conjunto Catania",
+    "category": "Conjunto",
+    "price": 15000,
+    "description": "Conjunto top + sort de lycra estampado, con elastico en el top",
+    "imageUrl": "/images/catania.jpeg"
+  }
+]

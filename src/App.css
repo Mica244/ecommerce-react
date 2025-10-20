@@ -1,0 +1,33 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    margin: 0;
+    padding: 0;
+}
+button {
+    background-color: black; /* Color principal */
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(108, 99, 255, 0.3);
+}
+
+button:hover {
+    background-color: rgb(54, 51, 51);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(108, 99, 255, 0.5);
+}
+
+.button:active {
+    transform: translateY(0);
+    box-shadow: 0 3px 6px rgba(108, 99, 255, 0.4);
+}

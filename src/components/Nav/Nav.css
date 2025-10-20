@@ -1,0 +1,43 @@
+.navbar {
+    background-color: #000; /* fondo negro */
+    padding: 1rem 2rem;
+}
+
+.navbar-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.navbar-brand {
+    color: #fff; /* letras blancas */
+    text-decoration: none;
+    margin-right: 1.5rem;
+    font-weight: bold;
+}
+
+.navbar-brand:hover {
+    color: #ccc;
+}
+
+.navbar-cart {
+    color: #fff;
+    text-decoration: none;
+    position: relative;
+    font-weight: bold;
+}
+
+.navbar-cart:hover {
+    color: #ccc;
+}
+
+.cart-badge {
+    background-color: red;
+    color: white;
+    border-radius: 50%;
+    padding: 0.2rem 0.5rem;
+    font-size: 0.8rem;
+    position: absolute;
+    top: -8px;
+    right: -12px;
+}

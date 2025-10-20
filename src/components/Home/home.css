@@ -1,0 +1,8 @@
+.full-screen-bg {
+  width: 100vw;
+  height: 100vh;
+  background-image: url('./ruta-de-tu-imagen.jpg');
+  background-size: cover; /* cubre todo el div */
+  background-position: center; /* centra la imagen */
+  background-repeat: no-repeat;
+}
